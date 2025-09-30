@@ -1,0 +1,136 @@
+/* Full page background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: url("C:\Users\katha\Downloads\luffy-vs-kaido-one-3840x2160-18361.jpg")
+    no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.todo-container {
+  width: 420px;
+  padding: 25px 30px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+/* Heading */
+.todo-container h2 {
+  margin-bottom: 22px;
+  color: #2d3436;
+  font-size: 28px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #6c5ce7, #00cec9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input + Button section */
+.input-area {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #6c5ce7;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-area input:focus {
+  border-color: #00cec9;
+  box-shadow: 0 0 8px rgba(0, 206, 201, 0.6);
+}
+
+/* Add Task Button */
+.input-area button {
+  padding: 12px 18px;
+  border: none;
+  background: linear-gradient(135deg, #6c5ce7, #00cec9);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.input-area button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Task list styling */
+.todo-container ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  text-align: left;
+}
+
+.todo-container li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #2d3436;
+  background: linear-gradient(90deg, #f1f2f6, #dfe6e9);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.todo-container li:hover {
+  background: linear-gradient(90deg, #74b9ff, #a29bfe);
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff7675;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  border-radius: 6px;
+  padding: 6px 10px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.delete-btn:hover {
+  background: #d63031;
+  transform: scale(1.1);
+}
+
+/* Fade in effect */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
